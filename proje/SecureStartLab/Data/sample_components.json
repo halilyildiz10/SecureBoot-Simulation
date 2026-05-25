@@ -1,0 +1,77 @@
+[
+  {
+    "name": "UEFI Firmware",
+    "type": "Firmware",
+    "version": "2.5",
+    "expectedHash": "a1b2c3d4e5f6789012345678901234567890abcdef",
+    "currentHash": "a1b2c3d4e5f6789012345678901234567890abcdef",
+    "publisher": "Trusted Firmware Vendor",
+    "isCritical": true,
+    "signature": {
+      "publisher": "Microsoft UEFI CA",
+      "isValid": true,
+      "isExpired": false,
+      "isRevoked": false
+    }
+  },
+  {
+    "name": "Windows Boot Manager",
+    "type": "Bootloader",
+    "version": "10.0.22631.1",
+    "expectedHash": "b2c3d4e5f6789012345678901234567890abcdef01",
+    "currentHash": "b2c3d4e5f6789012345678901234567890abcdef01",
+    "publisher": "Microsoft Corporation",
+    "isCritical": true,
+    "signature": {
+      "publisher": "Microsoft Windows UEFI CA",
+      "isValid": true,
+      "isExpired": false,
+      "isRevoked": false
+    }
+  },
+  {
+    "name": "Windows NT Kernel",
+    "type": "Kernel",
+    "version": "10.0.22631.388",
+    "expectedHash": "c3d4e5f6789012345678901234567890abcdef0123",
+    "currentHash": "c3d4e5f6789012345678901234567890abcdef0123",
+    "publisher": "Microsoft Corporation",
+    "isCritical": true,
+    "signature": {
+      "publisher": "Microsoft Windows Kernel Signing CA",
+      "isValid": true,
+      "isExpired": false,
+      "isRevoked": false
+    }
+  },
+  {
+    "name": "HAL (Hardware Abstraction Layer)",
+    "type": "Driver",
+    "version": "10.0.22631.1",
+    "expectedHash": "d4e5f6789012345678901234567890abcdef012345",
+    "currentHash": "d4e5f6789012345678901234567890abcdef012345",
+    "publisher": "Microsoft Corporation",
+    "isCritical": false,
+    "signature": {
+      "publisher": "Microsoft Windows Hardware Compatibility Publisher",
+      "isValid": true,
+      "isExpired": false,
+      "isRevoked": false
+    }
+  },
+  {
+    "name": "Windows 11 Pro",
+    "type": "OperatingSystem",
+    "version": "23H2 (Build 22631.388)",
+    "expectedHash": "e5f6789012345678901234567890abcdef01234567",
+    "currentHash": "e5f6789012345678901234567890abcdef01234567",
+    "publisher": "Microsoft Corporation",
+    "isCritical": false,
+    "signature": {
+      "publisher": "Microsoft Windows OS CA",
+      "isValid": true,
+      "isExpired": false,
+      "isRevoked": false
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "scenarioId": "SCN-001",
+    "scenarioName": "Normal Secure Boot",
+    "description": "All boot components are trusted and verified successfully. This represents a clean, secure boot process.",
+    "secureBootEnabled": true,
+    "tamperedComponent": null,
+    "expectedResult": "Boot Passed"
+  },
+  {
+    "scenarioId": "SCN-002",
+    "scenarioName": "Tampered Kernel",
+    "description": "Kernel hash is changed and integrity verification fails. Critical component failure blocks boot.",
+    "secureBootEnabled": true,
+    "tamperedComponent": "Kernel",
+    "expectedResult": "Boot Blocked"
+  },
+  {
+    "scenarioId": "SCN-003",
+    "scenarioName": "Unsigned Bootloader",
+    "description": "Bootloader does not have a valid digital signature. Without proper signing, boot cannot proceed.",
+    "secureBootEnabled": true,
+    "tamperedComponent": "Bootloader",
+    "expectedResult": "Boot Blocked"
+  },
+  {
+    "scenarioId": "SCN-004",
+    "scenarioName": "Revoked Certificate",
+    "description": "A component's certificate has been revoked by the certificate authority. Boot is blocked.",
+    "secureBootEnabled": true,
+    "tamperedComponent": "Driver",
+    "expectedResult": "Boot Blocked"
+  },
+  {
+    "scenarioId": "SCN-005",
+    "scenarioName": "Unknown Driver",
+    "description": "A driver from an unknown publisher is detected. May indicate potential security risk.",
+    "secureBootEnabled": true,
+    "tamperedComponent": "Driver",
+    "expectedResult": "Warning"
+  },
+  {
+    "scenarioId": "SCN-006",
+    "scenarioName": "Secure Boot Disabled",
+    "description": "Secure Boot is turned off in firmware settings. System boots without integrity checks.",
+    "secureBootEnabled": false,
+    "tamperedComponent": "Firmware",
+    "expectedResult": "Boot Blocked"
+  },
+  {
+    "scenarioId": "SCN-007",
+    "scenarioName": "Hash Mismatch",
+    "description": "File hash does not match expected value. Indicates potential tampering or corruption.",
+    "secureBootEnabled": true,
+    "tamperedComponent": "Bootloader",
+    "expectedResult": "Boot Blocked"
+  },
+  {
+    "scenarioId": "SCN-008",
+    "scenarioName": "Trusted Boot",
+    "description": "All components verified with fully trusted certificates and valid signatures. Optimal security state.",
+    "secureBootEnabled": true,
+    "tamperedComponent": null,
+    "expectedResult": "Boot Passed"
+  }
+]

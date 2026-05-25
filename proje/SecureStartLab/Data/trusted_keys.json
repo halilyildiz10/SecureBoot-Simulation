@@ -1,0 +1,56 @@
+[
+  {
+    "keyId": "KEY-001",
+    "owner": "Microsoft UEFI CA",
+    "keyType": "Platform Key",
+    "isTrusted": true,
+    "isRevoked": false,
+    "validFrom": "2020-01-01",
+    "validTo": "2030-12-31"
+  },
+  {
+    "keyId": "KEY-002",
+    "owner": "Microsoft Windows Kernel Signing CA",
+    "keyType": "Kernel Signing Key",
+    "isTrusted": true,
+    "isRevoked": false,
+    "validFrom": "2019-06-01",
+    "validTo": "2029-05-31"
+  },
+  {
+    "keyId": "KEY-003",
+    "owner": "Microsoft Windows Hardware Compatibility Publisher",
+    "keyType": "Driver Signing Key",
+    "isTrusted": true,
+    "isRevoked": false,
+    "validFrom": "2018-03-15",
+    "validTo": "2028-03-14"
+  },
+  {
+    "keyId": "KEY-004",
+    "owner": "UEFI Forum",
+    "keyType": "UEFI Certificate Authority",
+    "isTrusted": true,
+    "isRevoked": false,
+    "validFrom": "2021-01-01",
+    "validTo": "2031-12-31"
+  },
+  {
+    "keyId": "KEY-005",
+    "owner": "Unknown Vendor",
+    "keyType": "Driver Signing Key",
+    "isTrusted": false,
+    "isRevoked": false,
+    "validFrom": "2022-01-01",
+    "validTo": "2024-01-01"
+  },
+  {
+    "keyId": "KEY-006",
+    "owner": "RevokedSigner Inc.",
+    "keyType": "Code Signing Key",
+    "isTrusted": false,
+    "isRevoked": true,
+    "validFrom": "2019-01-01",
+    "validTo": "2021-01-01"
+  }
+]

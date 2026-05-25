@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build *)",
+      "Bash(dotnet run *)",
+      "mcp__plugin_context-mode_context-mode__ctx_batch_execute",
+      "mcp__plugin_context-mode_context-mode__ctx_search",
+      "Bash(cd \"/mnt/c/Users/onewe/OneDrive/Masaüstü/halil proje/SecureStartLab\")",
+      "Bash(ls -la \"/c/Users/onewe/OneDrive/Masaüstü/halil proje/SecureStartLab/SecureStartLab/Views/\")",
+      "Bash(dir \"C:\\\\Users\\\\onewe\\\\OneDrive\\\\Masaüstü\\\\halil proje\\\\SecureStartLab\\\\SecureStartLab\\\\Views\\\\\" 2>/dev/null || echo \"Trying find...\" && find \"/c/Users/onewe/OneDrive/Masaüstü/halil proje/SecureStartLab\" -name \"MainWindow.xaml\" 2>/dev/null | head -5)"
+    ]
+  }
+}
